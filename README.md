@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived. It holds Kin's earlier code graph, which I no longer maintain. Kin today is at [kinlab.ai](https://kinlab.ai). To add it to Claude Code, Codex or Gemini CLI, use [kinlab-ai/kin-plugin](https://github.com/kinlab-ai/kin-plugin). The steps below install the old code graph.
+
 <p align="center">
   <img src="docs/assets/kin-banner-2026.png" alt="Kin, a code repository for AI agents and the people who build with them" width="100%" />
 </p>
