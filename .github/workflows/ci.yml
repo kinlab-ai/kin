@@ -1456,7 +1456,7 @@ jobs:
         run: |
           node --check src/index.js
           node --check test/contracts.test.js
-          if out=$(node --test 2>&1); then status=0; else status=$?; fi
+          if out=$(node --test --test-reporter=tap 2>&1); then status=0; else status=$?; fi
           printf '%s\n' "$out"
           if [ "$status" -ne 0 ]; then
             echo "boundary-contracts suite failed with status $status" >&2
